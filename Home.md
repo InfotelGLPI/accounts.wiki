@@ -1,7 +1,3 @@
-h2. Français
+** Français
 
 [[fr_UseGuide|Mode d'emploi]]
-
-h2. English
-
-[[en_UseGuide|How to use]]
