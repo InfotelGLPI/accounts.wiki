@@ -1,3 +1,1 @@
-## Français
-
-[[Mode d'emploi]]
+ 
